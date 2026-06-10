@@ -1,0 +1,47 @@
+==================================================
+TCP PORT SCANNER
+==================================================
+Enter host/IP: scanme.nmap.org
+
+1. Scan single port
+2. Scan range of ports
+Select option (1/2): 2
+Start port: 20
+End port: 50
+
+Scanning scanme.nmap.org from port 20 to 50
+
+Port 22: OPEN
+Port 20: CLOSED
+Port 21: CLOSED
+Port 23: CLOSED
+Port 24: CLOSED
+Port 25: CLOSED
+Port 26: CLOSED
+Port 27: CLOSED
+Port 28: CLOSED
+Port 29: CLOSED
+Port 30: CLOSED
+Port 31: CLOSED
+Port 32: CLOSED
+Port 33: CLOSED
+Port 34: CLOSED
+Port 35: CLOSED
+Port 36: CLOSED
+Port 37: CLOSED
+Port 38: CLOSED
+Port 39: CLOSED
+Port 40: CLOSED
+Port 41: CLOSED
+Port 42: CLOSED
+Port 43: CLOSED
+Port 44: CLOSED
+Port 45: CLOSED
+Port 46: CLOSED
+Port 47: CLOSED
+Port 48: CLOSED
+Port 49: CLOSED
+Port 50: CLOSED
+
+Scan Completed!
+Results saved in scan_results.log
